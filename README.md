@@ -44,7 +44,9 @@ print(map(sort_by(people, p => p.age), p => p.name))
 
 ```
 $ verma run tour.vrm
+
 Alan is the oldest
+
 ["Ada", "Alan"]
 ```
 
@@ -66,7 +68,8 @@ Alan is the oldest
   pinned with a content hash in `verma.lock`.
 - **Real editor support.** A language server and a debug adapter give you live errors, rename,
   hover, navigation, breakpoints and stepping.
-- **Embeddable.** Run Verma scripts from inside your own JavaScript or TypeScript application.
+- **Embeddable.** Integrate and execute Verma scripts directly within your JavaScript or TypeScript applications,
+  with seamless support for HTML and CSS to build and style interactive websites and applications.
 
 ## Install
 
@@ -86,6 +89,7 @@ verma --version
 
 ```
 echo 'print("Hello, Verma!")' > hello.vrm
+
 verma run hello.vrm
 ```
 
@@ -121,7 +125,8 @@ verma repl
 
 ```
 main.vrm:3:13: error: argument 1: cannot pass number where string is expected
-  print(upper(5))
+
+ print(upper(5))
               ^
 ```
 
@@ -167,6 +172,7 @@ fn first<T>(xs: T[]): T | null {
 
 ```
 verma build app.vrm          # app.js: one file, runs anywhere with Node
+
 verma build app.vrm --exe    # app: one native executable, no Node needed
 ```
 
