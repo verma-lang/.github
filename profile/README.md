@@ -6,9 +6,9 @@
 
 **A small, typed, TypeScript-flavoured scripting language that is quick to learn and ships as one file.**
 
-[![npm](https://img.shields.io/npm/v/@nawrasse/verma?color=9EB17C&label=npm)](https://www.npmjs.com/package/@nawrasse/verma)
-[![VS Code](https://img.shields.io/visual-studio-marketplace/v/nawrasse.verma-language?color=9EB17C&label=VS%20Code)](https://marketplace.visualstudio.com/items?itemName=nawrasse.verma-language)
-[![License](https://img.shields.io/badge/license-VPSL%201.1-9EB17C)](LICENSE.md)
+[![NPM](https://img.shields.io/npm/v/@nawrasse/verma?color=9EB17C&label=NPM)](https://www.npmjs.com/package/@nawrasse/verma)
+[![VS Code Extension](https://img.shields.io/badge/VS%20Code%20Extension-Verma%20Language%20Support-9EB17C)](https://marketplace.visualstudio.com/items?itemName=nawrasse.verma-language)
+[![License](https://img.shields.io/badge/License-VPSL%201.1-9EB17C)](LICENSE.md)
 
 [Install](#install) | [Quick start](#quick-start) | [Why Verma?](#why-verma) | [The tools](#the-tools) | [Editor support](#editor-support) | [License](#license)
 
