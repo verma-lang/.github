@@ -8,7 +8,7 @@
 
 [![NPM](https://img.shields.io/npm/v/@nawrasse/verma?color=9EB17C&label=NPM)](https://www.npmjs.com/package/@nawrasse/verma)
 [![VS Code Extension](https://img.shields.io/badge/VS%20Code%20Extension-Verma%20Language%20Support-9EB17C)](https://marketplace.visualstudio.com/items?itemName=nawrasse.verma-language)
-[![License](https://img.shields.io/badge/License-VPSL%201.1-9EB17C)](LICENSE.md)
+[![License](https://img.shields.io/badge/License-VPSL%201.1-9EB17C)](https://github.com/verma-lang/.github/blob/main/LICENSE.md)
 
 [Install](#install) | [Quick start](#quick-start) | [Why Verma?](#why-verma) | [The tools](#the-tools) | [Editor support](#editor-support) | [License](#license)
 
@@ -200,13 +200,13 @@ install that first.
 
 - **Found a bug or have an idea?** [Open an issue](../../issues) and include your Verma version
   (`verma --version`), the code that goes wrong and what you expected to happen.
-- **Release notes:** see [CHANGELOG.md](CHANGELOG.md).
+- **Release notes:** see [CHANGELOG.md](https://github.com/verma-lang/.github/blob/main/CHANGELOG.md).
 - **Licensing and commercial licenses:** nawrasseandaloussi@gmail.com
 
 ## License
 
 Verma is proprietary software under the **Verma Proprietary Software License (VPSL) 1.1**
-([LICENSE.md](LICENSE.md)). In short:
+([LICENSE.md](https://github.com/verma-lang/.github/blob/main/LICENSE.md)). In short:
 
 - **Free** for individuals, students, schools, non-profits and open-source projects. An individual can even
   sell programs built with Verma for free until those programs earn more than **USD 10,000** in any
@@ -216,6 +216,6 @@ Verma is proprietary software under the **Verma Proprietary Software License (VP
 - **The programs you write are yours**, and the people who run them do not need a license of their own.
 - You may not copy, rebrand or resell Verma itself.
 
-This summary is not the agreement. Read [LICENSE.md](LICENSE.md) for the binding terms.
+This summary is not the agreement. Read [LICENSE.md](https://github.com/verma-lang/.github/blob/main/LICENSE.md) for the binding terms.
 
 Copyright © 2026 Nawrasse Andaloussi Dahman. All rights reserved.
